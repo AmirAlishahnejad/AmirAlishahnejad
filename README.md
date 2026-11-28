@@ -1,27 +1,50 @@
 <h1 align="center">AmirHossein Alishahnejad</h1>
-<p align="center"><strong>Robotics &amp; Control</strong><br>
-MSc student in Mechanical Engineering at IUST</p>
+
+<p align="center"><strong>Autonomous Mobile Robots · Reinforcement Learning · Nonlinear Control</strong><br>
+M.Sc. student at IUST · Research assistant at IDAS Laboratory</p>
+
 <p align="center">
-  <a href="https://amiralishahnejad.github.io/">Research Portfolio</a> &nbsp;·&nbsp;
+  <a href="#selected-work">Selected Work</a> ·
+  <a href="#conference-paper">Conference Paper</a> ·
+  <a href="https://amiralishahnejad.github.io/">Research Portfolio</a> ·
   <a href="https://www.linkedin.com/in/amir-alishahnejad">LinkedIn</a>
 </p>
 
-## Featured Project
-
-### Nonlinear Trajectory Tracking for a Differential-Drive Robot
-
-A MATLAB simulation of a mobile robot tracking a circular path under changing payloads and external disturbances. The study implements feedback linearization, backstepping, and fuzzy and adaptive sliding-mode control.
-
 <p align="center">
-  <a href="https://github.com/AmirAlishahnejad/Nonlinear-control-differential-drive-robot#demo">
-    <img src="https://raw.githubusercontent.com/AmirAlishahnejad/Nonlinear-control-differential-drive-robot/main/assets/Nonlinear-control.gif" alt="MATLAB simulation of a differential-drive robot tracking a circular reference path" width="560">
-  </a>
+  <a href="https://amiralishahnejad.github.io/#research"><img src="https://raw.githubusercontent.com/AmirAlishahnejad/AmirAlishahnejad.github.io/main/assets/images/TB3.jpg" alt="Mobile robot used in my navigation research" width="224"></a>
+  <a href="https://amiralishahnejad.github.io/#engineering"><img src="https://raw.githubusercontent.com/AmirAlishahnejad/AmirAlishahnejad.github.io/main/assets/images/engineering-work.jpg" alt="Working on a differential-drive robot prototype" width="168"></a>
 </p>
 
-[View source code](https://github.com/AmirAlishahnejad/Nonlinear-control-differential-drive-robot) · [Watch the simulation](https://github.com/AmirAlishahnejad/Nonlinear-control-differential-drive-robot#demo)
+I study how mobile robots learn to navigate and how their controllers respond to disturbances. My work spans simulation, mechanical design, and prototype fabrication.
 
-## Current Research
+## Selected Work
 
-I study reinforcement learning for autonomous mobile robot navigation, with a focus on end-to-end learning for navigation policies.
+### Nonlinear Trajectory Tracking
 
-[Explore my research](https://amiralishahnejad.github.io/#research)
+I implemented feedback linearization, backstepping, and fuzzy and adaptive sliding-mode controllers in MATLAB for a differential-drive robot. The simulation follows a circular reference path under changing payloads and external disturbances and records tracking errors and wheel torques.
+
+<p align="center">
+  <a href="https://github.com/AmirAlishahnejad/Nonlinear-control-differential-drive-robot#demo"><img src="https://raw.githubusercontent.com/AmirAlishahnejad/Nonlinear-control-differential-drive-robot/main/assets/Nonlinear-control.gif" alt="Simulated robot following a circular reference path under payload variation and disturbances" width="560"></a>
+</p>
+
+[MATLAB source code](https://github.com/AmirAlishahnejad/Nonlinear-control-differential-drive-robot) · [Simulation demo](https://github.com/AmirAlishahnejad/Nonlinear-control-differential-drive-robot#demo)
+
+### End-to-End Learning for Robot Navigation
+
+In my current M.Sc. research, I explore how mobile robots can learn navigation policies from sensor observations. I use ROS 2 and Gazebo to evaluate these policies in simulation.
+
+[Research overview](https://amiralishahnejad.github.io/#research)
+
+### Differential-Drive Robot Prototyping
+
+I worked on the mechanical design, CAD assembly, and fabrication of a two-wheeled mobile platform for service robotics. During my engineering internship, I also developed CAD for a service-robot concept.
+
+[Engineering projects](https://amiralishahnejad.github.io/#engineering)
+
+## Conference Paper
+
+**Design and Fabrication of a Two-Wheeled Differential-Drive Platform for Service Robots**  
+AmirHossein Alishahnejad, Sara Emami, and MohammadReza Haghjoo  
+Iranian Society of Mechanical Engineers Conference
+
+[Publication details](https://amiralishahnejad.github.io/#publications)
