@@ -19,6 +19,16 @@ I study how mobile robots learn to navigate and how their controllers respond to
 
 ## Selected Work
 
+### NavFailureLab
+
+I built a ROS 2 Nav2 and Gazebo testbed to study how mobile robot navigation fails. I compare DWB and MPPI on a simulated TurtleBot3 Burger, with and without Nav2 Collision Monitor, and log physical contacts, trajectories, and mission outcomes to analyze each run.
+
+<p align="center">
+  <a href="https://github.com/AmirAlishahnejad/NavFailureLab#experimental-demonstrations"><img src="https://raw.githubusercontent.com/AmirAlishahnejad/NavFailureLab/main/media/demos/dwb_cm.gif" alt="Simulated TurtleBot3 Burger navigating past a moving obstacle using DWB with Nav2 Collision Monitor" width="360"></a>
+</p>
+
+[Project repository](https://github.com/AmirAlishahnejad/NavFailureLab) · [Simulation demos](https://github.com/AmirAlishahnejad/NavFailureLab#experimental-demonstrations)
+
 ### Nonlinear Trajectory Tracking
 
 I implemented feedback linearization, backstepping, and fuzzy and adaptive sliding-mode controllers in MATLAB for a differential-drive robot. The simulation follows a circular reference path under changing payloads and external disturbances and records tracking errors and wheel torques.
